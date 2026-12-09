@@ -156,3 +156,24 @@ ul {
 .stat-card:last-child p {
     color: #765B32;
 }
+/* Style the task input field */
+#taskInput {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #DCE5D9;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* Highlight input when selected */
+#taskInput:focus {
+    outline: none;
+    border-color: #244B3C;
+}
+/* Add hover effect to the button */
+#taskForm button:hover {
+    background-color: #37644F;
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
