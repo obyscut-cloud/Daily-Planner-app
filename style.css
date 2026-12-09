@@ -1,5 +1,5 @@
 /* Reset default browser spacing */
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -15,31 +15,42 @@ body {
 /*Main page colours and fonts*/
 header {
     background-color: #FFFFFF;
-    padding: 30px;
+    padding:25px 35px;
     border-bottom: 1px solid #E8EFE5;
 }
-
-/*Navigation menu*/
-nav {
+ .dashboard-container {
+    display: flex;
+    min-height: calc(100vh - 100px);
+ }
+ /* Create a vertical sidebar */
+ nav {
+    width: 230px;
+    flex-shrink: 0;
     background-color: #244B3C;
-    padding: 22px;
-}
-
-/* Navigation links */
+    padding: 30px 20px;
+    display:flex;
+    flex-direction: column;
+    gap: 15px;
+ }
+/* Sidebar navigation links */
 nav a {
     color:#FFFFFF;
     text-decoration: none;
-    margin-right: 25px;
-    font-weight: 500;
+    display: block;
+    padding: 13px;
+    border-radius: 8px;
 }
 
 /* Navigation hover effect*/
 nav a:hover {
+    background-color: #37644F;
     color:#D6B77A;
 }
 
 /*Main dashboard content */
 main {
+    flex: 1;
+    min-width: 0;
     padding: 35px;
 }
  
@@ -50,7 +61,7 @@ section {
     margin-bottom: 25px;
     border-radius:14px;
     box-shadow: 0 4px 15px rgba(36,75,60,0.5);
-    border: 14px;
+    border: 1px solid #E8EFE5;
 }
 
 /* SEction headings */
@@ -61,21 +72,19 @@ h2 {
 
 /* Task form */
 form {
-    margin-top: 22px;
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
 }
 
 /*Task input field */
 input {
     padding: 13px;
-    width: 70%;
+    min-width: 0;
+    padding: 13px;
     border: 1px solid #DCE5D9;
     border-radius: 8px;
-    outline: none;
-}
-
-/*Input focus effect */
-input focus {
-    border-color: #73946B;
+    flex: 1;
 }
 
 /*Add task button */
@@ -97,4 +106,11 @@ button:hover {
 ul {
     margin-top: 20px;
     padding-left: 20px;
+}
+/* Sidebar brand heading */
+.sidebar-title {
+    color: #FFFFFF;
+    font-size: 22px;
+    margin-bottom: 25px;
+    padding-left: 12px;
 }
