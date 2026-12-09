@@ -114,3 +114,45 @@ ul {
     margin-bottom: 25px;
     padding-left: 12px;
 }
+/* Arrange statistics cards in a row */
+.stats-container {
+    display: flex;
+    gap: 20px;
+}
+
+/* Individual statistics card */
+.stat-card {
+    flex: 1;
+    background-color: #E8EFE5;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #DCE5D9;
+}
+
+/* Statistics card headings */
+.stat-card h3 {
+    color: #244B3C;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Statistics numbers */
+.stat-card p {
+    color: #244B3C;
+    font-size: 30px;
+    font-weight: bold;
+}
+.stat-card:last-child {
+    background-color: #F5EBDD;
+    border-color: #E5D5B8;
+}
+
+/* Change the Pending heading colour */
+.stat-card:last-child h3 {
+    color: #765B32;
+}
+
+/* Change the Pending number colour */
+.stat-card:last-child p {
+    color: #765B32;
+}

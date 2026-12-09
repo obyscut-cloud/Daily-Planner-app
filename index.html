@@ -28,16 +28,32 @@
 <!--Main content of the dashboard-->
     <main>
 <!--Welcome message-->
-        <section>
+     <section>
             <h2>Welcome back!</h2>
             <p>Here is your daily overview.</p>
-        </section>
-<!--Overview of task statistics-->
-        <section>
-            <h2>My Tasks</h2>
-             <p>Total tasks: 0</p>
-             <p>completed tasks: 0</p>
-             <p>Pending tasks: 0</p>
+    </section>
+<!--Dashboard statistics-->
+    <section class="stats-container">
+            <!--Total number of tasks-->
+        <div class="stat-card">
+            <h3>Total Tasks</h3>
+             <p id="Total tasks">0</p>
+        </div>
+
+        <!--Number of completed tasks-->
+         <div class="stat-card">
+            <h3>Completed</h3>
+            <p id="completedTasks">0</p>
+         </div>
+
+         <!--Number of pending tasks-->
+        <div class="stat-card">
+            <h3>Pending</h3>
+            <p id="pendingTasks">0</p>
+        </div>
+
+    </section>
+
 
 <!--Form for adding new tasks-->
     <form id="taskForm">
