@@ -4,12 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daily-Planner-App</title>
-    <link alt="stylesheet" href="style.css">
+    <!--Connect the external CSS stylesheet-->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>
-        Daily Planner App
-    </h1>
+<!--This is the page header-->
+    <header>
+      <h1>
+        My Daily Planner App </h1>
+      <p>Organise your day, one task at a time. </p>
+    </header>
+<!--Navigation links for moving around the app-->
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">My Tasks</a>
+        <a href="#">Calendar</a>
+        <a href="#">Settings</a>
+    </nav>
+<!--Main content of the dashboard-->
+    <main>
+<!--Welcome message-->
+        <section>
+            <h2>Welcome back!</h2>
+            <p>Here is your daily overview.</p>
+        </section>
+<!--Overview of task statistics-->
+        <section>
+            <h2>My Tasks</h2>
+             <p>Total tasks: 0</p>
+             <p>completed tasks: 0</p>
+             <p>Pending tasks: 0</p>
+
+<!--Form for adding new tasks-->
+    <form id="taskForm">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Enter a new task"
+        >
+
+        <button type="submit">Add Task</button>
+    </form>
+<!--Tasks will be displayed here using JavaScript-->
+    <ul id="taskList"></ul>
+
+    </section>
+
+
+    </main>
+
+
 
 
     <script src="app"></script>

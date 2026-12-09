@@ -1,0 +1,100 @@
+/* Reset default browser spacing */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Main page styling*/
+body {
+    font-family:Arial, sans-serif;
+    background-color:#FAF8F2;
+    color: #34443A;
+}
+
+/*Main page colours and fonts*/
+header {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-bottom: 1px solid #E8EFE5;
+}
+
+/*Navigation menu*/
+nav {
+    background-color: #244B3C;
+    padding: 22px;
+}
+
+/* Navigation links */
+nav a {
+    color:#FFFFFF;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: 500;
+}
+
+/* Navigation hover effect*/
+nav a:hover {
+    color:#D6B77A;
+}
+
+/*Main dashboard content */
+main {
+    padding: 35px;
+}
+ 
+/* Dashboard sections */
+section {
+    background-color: #FFFFFF;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius:14px;
+    box-shadow: 0 4px 15px rgba(36,75,60,0.5);
+    border: 14px;
+}
+
+/* SEction headings */
+h2 {
+    color: #244B3C;
+    margin-bottom: 18px;
+}
+
+/* Task form */
+form {
+    margin-top: 22px;
+}
+
+/*Task input field */
+input {
+    padding: 13px;
+    width: 70%;
+    border: 1px solid #DCE5D9;
+    border-radius: 8px;
+    outline: none;
+}
+
+/*Input focus effect */
+input focus {
+    border-color: #73946B;
+}
+
+/*Add task button */
+button {
+    background-color: #244B3C;
+    color:#FFFFFF;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #37644F;
+}
+
+/*Task list */
+ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
